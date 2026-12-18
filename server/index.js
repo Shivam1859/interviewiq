@@ -17,7 +17,7 @@ const allowedOrigins = new Set(
         .map(origin => origin.trim().replace(/\/$/, ""))
         .filter(Boolean)
 )
-allowedOrigins.add("http://localhost:5173")
+allowedOrigins.add("https://interviewiq-1-0ofi.onrender.com")
 allowedOrigins.add("http://127.0.0.1:5173")
 
 app.use(cors({
